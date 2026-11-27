@@ -1,0 +1,15 @@
+- insert:
+    - id: notion-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: notion
+        transport: stdio
+        command: 'C:\Users\jason\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe'
+        args:
+          - 'node_modules\@notionhq\notion-mcp-server\bin\cli.mjs'
+          - '--transport'
+          - 'stdio'
+        cwd: 'D:\Work\教学\physics\lec\必修一\dsh-notion-mcp'
+        env:
+          NOTION_TOKEN: 'ntn_REPLACE_WITH_YOUR_TOKEN'
+        failOnStartupError: true

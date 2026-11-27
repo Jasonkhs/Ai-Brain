@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Notion MCP",
+    "description": "通过 stdio 连接官方 Notion MCP 服务器（内部集成令牌，NOTION_TOKEN），将 Notion 的搜索、页面、数据库和评论工具注册为 mcp__notion__*。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Notion MCP",
+    "description": "Connects the official Notion MCP server over stdio with an internal integration token, exposing Notion search, page, database, and comment tools as mcp__notion__*.",
+    "detail": "docs/DETAIL.md"
+  }
+}
