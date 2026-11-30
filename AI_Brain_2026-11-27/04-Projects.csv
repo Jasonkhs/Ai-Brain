@@ -1,0 +1,2 @@
+﻿"Name","Status","Goal","Next Step","Agents","Repo or Link"
+"AI Brain","Active","用 Notion 做 AI 外置大脑,所有 agent 先读文档再做任务,同时控制上下文占用(只读全局规范和与项目、自身分工相关的条目)","填写 01 Context、各 Playbook 和 08 Agent 分工;在各 agent 里加入固定指令,并在全新对话里测试「先读 Boot 再按需读取」的流程","codex, dsh, zcode, claude",
