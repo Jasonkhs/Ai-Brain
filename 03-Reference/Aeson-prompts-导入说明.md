@@ -1,20 +1,20 @@
 # 📥 Aeson-prompts 导入说明
 
 > 来源:https://app.notion.com/p/42528bf4c52f8110b35fd764b9e77106
-> 导出时间:2026-11-27 · zcode 抓取 · Notion 为唯一权威来源,本文件仅为静态快照
+> 导出时间:2026-11-30 · dsh 抓取 · Notion 为唯一权威来源,本文件仅为静态快照
 
 ---
 
-> 面向人类的说明页,agent 不需要读取。记录从 Aeson-prompts 导入了什么、怎么优化的、哪些地方需要你确认。
+> 📥 面向人类的说明页,agent 不需要读取。记录从 Aeson-prompts 导入了什么、怎么优化的、哪些地方需要你确认。
 
 ## 来源
 
 - 仓库:Aeson-prompts(作者 jspi-aeson),Apache 2.0 许可证。导入日期 2026-11-27。
-- 使用的文件:`AI编程/代码规范/CodeGuidelines.md`、`CodeStyles.md`,`AI编程/全局提示词/Karpathy.md`,以及 `ReliableCoding/Codex.md`、`ClaudeCode.md`。后两者与 Karpathy.md 内容基本一致,只有说明文件名和任务工具名不同。
+- 使用的文件:`AI编程/代码规范/CodeGuidelines.md`、`CodeStyles.md`,`AI编程/全局提示词/Karpathy.md`,以及 `ReliableCoding/Codex.md`、`ClaudeCode.md`。后两者与 [Karpathy.md](http://Karpathy.md) 内容基本一致,只有说明文件名和任务工具名不同。
 - 落点:
-  - 工作流程 ← ReliableCoding 的任务处理指南、任务回顾、文档与记忆
-  - 代码规范 ← CodeGuidelines、CodeStyles、质量要求、测试与验证
-  - 沟通方式 ← 沟通原则,以及 CodeGuidelines 中关于回复行为的条目
+	- 工作流程 ← ReliableCoding 的任务处理指南、任务回顾、文档与记忆
+	- 代码规范 ← CodeGuidelines、CodeStyles、质量要求、测试与验证
+	- 沟通方式 ← 沟通原则,以及 CodeGuidelines 中关于回复行为的条目
 - 未导入:日常使用类提示词(PPT、图片、写作、角色扮演等)、前端/后端/部署/爬虫规范。已在后续导入 30DaysReview 和 AI 上下文审计,分别对应 02 Playbooks 下的「30天复盘」和「上下文审计」。需要时可以再导入。
 
 ## 解决的冲突与问题

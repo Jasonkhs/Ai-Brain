@@ -13,14 +13,16 @@
 | 路径 | 对应 Notion 内容 |
 | --- | --- |
 | [00-Boot.md](00-Boot.md) | Boot：读取协议、路由表、写回规则、权限边界 |
+| [00-Boot-附录.md](00-Boot-附录.md) | Boot 附录：写回规则的细节与权限边界（收尾或写入时读） |
 | [01-Context.md](01-Context.md) | 01 Context：用户画像与偏好 |
-| [02-Playbooks/](02-Playbooks/README.md) | 02 Playbooks：7 个 Playbook |
+| [02-Playbooks/](02-Playbooks/README.md) | 02 Playbooks：8 个 Playbook |
 | [03-Reference/](03-Reference/README.md) | 03 Reference：资料库 |
 | [04-Projects.csv](04-Projects.csv) | 04 Projects：项目库 |
 | [05-Decisions.csv](05-Decisions.csv) | 05 Decisions：决策日志 |
 | [06-Agent-Log.csv](06-Agent-Log.csv) | 06 Agent Log：agent 工作记录 |
 | [07-Agent-接入指令.md](07-Agent-接入指令.md) | 07 Agent 接入指令 |
 | [08-Agent-分工.md](08-Agent-分工.md) | 08 Agent 分工 |
+| [09-Tasks.csv](09-Tasks.csv) | 09 Tasks：任务单库 |
 | [tools/dsh-notion-mcp/](tools/dsh-notion-mcp/README.md) | DSH 的 Notion MCP bundle（读取/写入用的工具） |
 
 ## 更新方式
